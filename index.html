@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Single Page Website</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+    * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+        font-family: "Segoe UI", sans-serif;
+    }
+
+    body {
+        background: linear-gradient(135deg, #667eea, #764ba2);
+        color: #333;
+    }
+
+    header {
+        height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .card {
+        background: white;
+        width: 90%;
+        max-width: 900px;
+        border-radius: 15px;
+        padding: 40px;
+        box-shadow: 0 20px 50px rgba(0,0,0,0.25);
+        text-align: center;
+    }
+
+    .card h1 {
+        font-size: 40px;
+        margin-bottom: 10px;
+        color: #333;
+    }
+
+    .card p {
+        font-size: 18px;
+        color: #666;
+        margin-bottom: 30px;
+    }
+
+    .features {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 20px;
+        margin-top: 30px;
+    }
+
+    .feature {
+        background: #f4f4f4;
+        padding: 25px;
+        border-radius: 12px;
+        transition: 0.3s;
+    }
+
+    .feature:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    }
+
+    .feature h3 {
+        margin-bottom: 10px;
+        color: #444;
+    }
+
+    .btn {
+        margin-top: 40px;
+        display: inline-block;
+        padding: 14px 30px;
+        background: #667eea;
+        color: white;
+        border-radius: 30px;
+        text-decoration: none;
+        font-size: 16px;
+        transition: 0.3s;
+    }
+
+    .btn:hover {
+        background: #5a67d8;
+    }
+
+    footer {
+        text-align: center;
+        padding: 20px;
+        color: white;
+        font-size: 14px;
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="card">
+        <h1>Clean One-Page Website</h1>
+        <p>Modern UI • Single Page • Pure HTML & CSS</p>
+
+        <div class="features">
+            <div class="feature">
+                <h3>Simple</h3>
+                <p>No frameworks. No clutter. Just clean structure.</p>
+            </div>
+            <div class="feature">
+                <h3>Responsive</h3>
+                <p>Works on mobile, tablet, and desktop.</p>
+            </div>
+            <div class="feature">
+                <h3>Professional</h3>
+                <p>Looks like something you can actually show.</p>
+            </div>
+        </div>
+
+        <a href="#" class="btn">Get Started</a>
+    </div>
+</header>
+
+<footer>
+    © 2026 Single Page UI
+</footer>
+
+</body>
+</html>
